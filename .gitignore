@@ -1,0 +1,16 @@
+.venv/
+.data/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+tokens.json
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.pem
+*.key
+.DS_Store

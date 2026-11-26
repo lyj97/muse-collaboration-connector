@@ -1,0 +1,8 @@
+{
+  "request_id": "muse-connector-handoff-001",
+  "expected_version": 2,
+  "action": "handoff",
+  "to_actor": "codex",
+  "summary": "这是交接请求模板。实际使用时替换为已核实的检查结果、待定问题和下一步。",
+  "references": []
+}

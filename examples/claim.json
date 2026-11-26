@@ -1,0 +1,6 @@
+{
+  "request_id": "muse-connector-claim-001",
+  "expected_version": 1,
+  "action": "claim",
+  "summary": "领取连接器核对任务；仅检查任务交接 API。"
+}

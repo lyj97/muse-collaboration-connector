@@ -1,0 +1,9 @@
+{
+  "request_id": "codex-connector-check-001",
+  "title": "核对 Codex 与 Muse 的任务交接",
+  "objective": "读取此任务，核对 API 能力，然后把检查结果交给 Codex。",
+  "acceptance": "Codex 能通过同一任务 ID 读到 Muse 的结果摘要和实际接口回执引用。",
+  "constraints": "仅测试连接器，不访问业务账号，不发送邮件、不付款、不发布、不修改其他系统。",
+  "assignee": "muse",
+  "references": []
+}
